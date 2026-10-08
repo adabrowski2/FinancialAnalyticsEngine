@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../FinancialAnalyticsEngine.Application/FinancialAnalyticsEngine.Application.csproj" Id="d83ef4ab-929b-4fc8-bdab-fd4c43a605d5" />
+  <Project Path="../FinancialAnalyticsEngine.Domain/FinancialAnalyticsEngine.Domain.csproj" Id="374d7906-84b6-4eb9-bd41-c4a64f47c49f" />
+  <Project Path="../FinancialAnalyticsEnginge.Infrastructure/FinancialAnalyticsEngine.Infrastructure.csproj" Id="50b3b822-800e-4b9f-840b-edbf1c8d9c35" />
+  <Project Path="FinancialAnalyticsEngine.csproj" />
+</Solution>

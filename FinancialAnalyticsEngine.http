@@ -1,0 +1,6 @@
+@FinancialAnalyticsEngine_HostAddress = http://localhost:5239
+
+GET {{FinancialAnalyticsEngine_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
